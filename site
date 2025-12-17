@@ -1,0 +1,50 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Para você ❤</title>
+  <style>
+    body {
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #333;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: auto;
+    }
+    .heart {
+      font-size: 3em;
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Para você, meu amor 💕</h1>
+
+  <div class="heart">❤</div>
+
+  <p>
+    Mesmo com o oceano entre nós, você está presente em todos os meus dias.
+    Esse site é só um pedacinho do quanto eu te amo.
+  </p>
+
+  <p>
+    Je t’aime aujourd’hui et toujours 🇫🇷
+  </p>
+
+</body>
+</html>
